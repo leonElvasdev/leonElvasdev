@@ -1,7 +1,6 @@
 # Olá, eu sou Leon 👋
 
-Sou técnico em Desenvolvimento de Sistemas
-Tenho formação técnica em Desenvolvimento de Sistemas (integrada ao ensino médio)
+Sou técnico em Desenvolvimento de Sistemas!
 
 ## Habilidades
 - Linguagens: Python, Java, HTML, CSS, JavaScript.
